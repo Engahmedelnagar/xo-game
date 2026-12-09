@@ -110,7 +110,7 @@ function endGame(result, winningLine) {
 
 function startNewRound() {
   board = Array(9).fill(null);
-  currentPlayer = "X";
+  currentPlayer = STARTING_PLAYER;
   gameOver = false;
 
   cells.forEach((cell) => {
