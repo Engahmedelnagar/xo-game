@@ -81,7 +81,7 @@ function getWinningLine(currentBoard) {
   for (const line of WIN_LINES) {
     const [a, b, c] = line;
     if (
-      currentBoard[a] &&
+      currentBoard[a] !== null &&
       currentBoard[a] === currentBoard[b] &&
       currentBoard[a] === currentBoard[c]
     ) {
