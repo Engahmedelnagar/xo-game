@@ -93,6 +93,7 @@ function getWinningLine(currentBoard) {
 
 function endGame(result, winningLine) {
   gameOver = true;
+  statusEl.setAttribute("aria-live", "assertive");
   cells.forEach((cell) => (cell.disabled = true));
 
   if (result === "win") {
