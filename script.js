@@ -102,7 +102,7 @@ function endGame(result, winningLine) {
     winningLine.forEach((index) => cells[index].classList.add("win"));
   } else {
     scores.draws += 1;
-    statusEl.textContent = "It's a draw!";
+    statusEl.textContent = "It's a draw! No winner this round.";
   }
 
   updateScoreboard();
