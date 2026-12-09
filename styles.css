@@ -128,7 +128,9 @@ body {
 }
 
 .cell:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #818cf8;
 }
 
 .cell:active:not(:disabled) {
