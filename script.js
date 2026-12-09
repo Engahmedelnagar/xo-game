@@ -42,7 +42,7 @@ function init() {
 function onCellClick(event) {
   const index = Number(event.currentTarget.dataset.index);
 
-  if (gameOver || board[index] !== null) {
+  if (gameOver || board[index] !== null || index < 0 || index > 8) {
     return;
   }
 
