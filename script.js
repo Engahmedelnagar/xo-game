@@ -23,7 +23,8 @@ const scoreXCard = document.getElementById("scoreX");
 const scoreOCard = document.getElementById("scoreO");
 
 let board = Array(9).fill(null);
-let currentPlayer = "X";
+const STARTING_PLAYER = "X";
+let currentPlayer = STARTING_PLAYER;
 let gameOver = false;
 let scores = { X: 0, O: 0, draws: 0 };
 
